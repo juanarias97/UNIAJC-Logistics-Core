@@ -1,0 +1,17 @@
+# Archivos compilados por Maven
+target/
+
+# Archivos compilados de Java
+*.class
+
+# Configuracion de editores
+.vscode/
+.idea/
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
+
+# Variables de entorno
+.env
